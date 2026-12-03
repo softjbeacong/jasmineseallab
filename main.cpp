@@ -32,20 +32,30 @@ void min_of_two() {
     (void)m;
 }
 
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
 extern "C" int quiet_grove();
-extern "C" void silver_lantern();
-extern "C" void lucid_vale();
-extern "C" void frost_meadow();
-extern "C" void subtle_orbit();
+extern "C" void subtle_harbor();
+extern "C" void sable_ember();
 
 int main() {
     char_frequency();
     text_length();
     digit_product();
     min_of_two();
-    silver_lantern();
-    lucid_vale();
-    frost_meadow();
-    subtle_orbit();
+    bit_flip();
+    half_value();
+    subtle_harbor();
+    sable_ember();
     return quiet_grove();
 }
