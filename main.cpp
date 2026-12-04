@@ -44,9 +44,23 @@ void half_value() {
     (void)half;
 }
 
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
 extern "C" int quiet_grove();
-extern "C" void subtle_harbor();
-extern "C" void sable_ember();
+extern "C" void golden_canyon();
+extern "C" void verdant_compass();
 
 int main() {
     char_frequency();
@@ -55,7 +69,9 @@ int main() {
     min_of_two();
     bit_flip();
     half_value();
-    subtle_harbor();
-    sable_ember();
+    xor_checksum();
+    arithmetic_sum();
+    golden_canyon();
+    verdant_compass();
     return quiet_grove();
 }
